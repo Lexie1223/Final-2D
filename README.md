@@ -1,7 +1,8 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-TODO.
+One technical problem I encountered was that the cat sometimes got stuck near the walls or fell through the edge of the floor. At first, I thought there was something wrong with my jumping code so I checked OnCollisionStay2D() in my player class. This method checks the Ground tag and contact normal to determine whether the player can jump. I first tried using a Physics Material 2D with zero friction, but the cat could still fall near the edge. Then I checked the green collider outlines in the Scene view and adjusted the Size and Offset of the BoxCollider2D components to remove the gaps between the floor and walls. After these changes, the cat could move and jump normally without falling out of the level.
+
 
 ### Milestone 2
 TODO.
