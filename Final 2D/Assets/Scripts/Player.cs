@@ -54,12 +54,15 @@ public class Player : MonoBehaviour
         {
             Kick();
         }
+        _animator.SetBool("walking", Mathf.Abs(horizontal) > 0.1f);
+        _animator.SetBool("grounded", _isGrounded);
     }
 
     // ------------------------------------------------------------------------
     private void Kick()
     {
         // Set animation parameter.
+        _animator.SetTrigger("kick");
         if (_facingLeft)
         {
             _kickLeft.SetActive(true);
