@@ -10,12 +10,12 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-https://frenchfries666.itch.io/milestone1-2d
+https://frenchfries666.itch.io/milestone1-2d to xiangyi Li
 
 I really like the visual design of your game. The platforms, in particular, create a feel reminiscent of a 2D maze. The game offers a fair challenge since there are many items to collect, completing all objectives within the time limit definitely requires some practice. No bugs were encountered during my playthrough.
 
 #### Report 2
-https://raincozhang.itch.io/milestone1
+https://raincozhang.itch.io/milestone1 to xinyue Zhang
 
 I really liked the simple and clean visual design of your game because it made the environment easy to understand and the items easy to find. However, I noticed that the items flew a little too far when I kicked them, so I think slightly reducing the kicking force could improve the gameplay experience. I did not encounter any noticeable bugs during my playtest.
 
