@@ -12,7 +12,7 @@ TODO.
 #### Report 1
 https://frenchfries666.itch.io/milestone1-2d
 
-I really like the visual design of her game. The platforms, in particular, create a feel reminiscent of a 2D maze. The game offers a fair challenge since there are many items to collect, completing all objectives within the time limit definitely requires some practice. No bugs were encountered during my playthrough.
+I really like the visual design of your game. The platforms, in particular, create a feel reminiscent of a 2D maze. The game offers a fair challenge since there are many items to collect, completing all objectives within the time limit definitely requires some practice. No bugs were encountered during my playthrough.
 
 #### Report 2
 https://raincozhang.itch.io/milestone1
